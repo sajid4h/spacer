@@ -1,0 +1,271 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Global CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #100923;
+    color: white;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #180e35;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #f5bd45;
+}
+
+.logo span {
+    font-size: 12px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5bd45;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #f5bd45;
+    color: #160d2d;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 600px;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background: radial-gradient(
+        circle at 80% 50%,
+        #302064,
+        #100923 60%
+    );
+}
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h4,
+.about-content h4,
+.products h4,
+.contact h4 {
+    color: #f5bd45;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #f5bd45;
+}
+
+.hero-content p {
+    color: #c4bdd4;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px #0008;
+}
+
+/* About Section */
+.about {
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    background: #180e35;
+}
+
+.about-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-content h2,
+.products h2,
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-content p,
+.contact p {
+    color: #c4bdd4;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* Products Section */
+.products {
+    text-align: center;
+    padding: 90px 10%;
+}
+
+.product-card {
+    background: #1b1239;
+    border: 1px solid #392963;
+    max-width: 400px;
+    padding: 25px;
+    margin: 40px auto 0;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.product-card h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.product-card p {
+    color: #c4bdd4;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 90px 10%;
+    background: #180e35;
+}
+
+/* Footer */
+footer {
+    background: #090516;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: #aaa2bf;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 320px;
+        height: 350px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .products h2,
+    .contact h2,
+    .about-content h2 {
+        font-size: 29px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
